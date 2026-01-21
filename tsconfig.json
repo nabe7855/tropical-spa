@@ -30,5 +30,8 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules",
+    "トロピカルspa-_-大阪・十三の10代・20代美少女メンズエステ"
+  ]
 }
